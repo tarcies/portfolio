@@ -1,6 +1,6 @@
 .divider {
   flex: 1;
-  min-height: 1px;
-  max-height: 1px;
+  min-height: 2px;
+  max-height: 2px;
   background-color: var(--border);
 }
