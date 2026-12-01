@@ -1,4 +1,5 @@
 import styles from "./Layout.module.css";
+import { ViewTransition } from "react";
 import { Outlet } from "react-router";
 import { Header } from "./Header";
 import { Footer } from "./Footer";
@@ -10,9 +11,11 @@ export function Layout() {
       <WIP></WIP>
       <div className="container">
         <Header />
-        <main className={styles.main}>
-          <Outlet /> {/* the current route's page renders here */}
-        </main>
+        <ViewTransition>
+          <main>
+            <Outlet />
+          </main>
+        </ViewTransition>
         <Footer />
       </div>
     </>
