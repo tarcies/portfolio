@@ -43,11 +43,9 @@ export function ProjectModal({
         <div className={styles.text}>
           {project.text?.map((t) => (
             <div key={t.subtitle}>
-              <TextBlock
-                level="h2"
-                title={t.subtitle}
-                body={t.body}
-              ></TextBlock>
+              <TextBlock level="h2" title={t.subtitle}>
+                {t.body}
+              </TextBlock>
               <Gap height="var(--space-10 )"></Gap>
             </div>
           ))}

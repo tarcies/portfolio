@@ -4,19 +4,20 @@ import styles from "./TextBlock.module.css";
 type input = {
   level?: string;
   title?: string;
-  body?: string;
+  className?: string;
+  children?: any;
 };
 
-export function TextBlock({ level = "h1", title, body }: input) {
+export function TextBlock({ level = "h1", title, className, children }: input) {
   return (
-    <div className={styles.p}>
+    <div className={`${styles.p} ${className}`}>
       {title && (
         <div className={`${level} ${styles.title}`}>
           {title}
           <Divider></Divider>
         </div>
       )}
-      {body && <p className="body">{body}</p>}
+      {children && <p className="body">{children}</p>}
     </div>
   );
 }
