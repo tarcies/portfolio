@@ -1,0 +1,23 @@
+.circle {
+  aspect-ratio: 1;
+  max-width: 600px;
+  width: 40dvw;
+  border: 6px solid var(--border);
+  border-radius: var(--radius-full);
+  align-self: center;
+  justify-self: center;
+  margin: var(--space-12);
+  scrollbar-width: none;
+  scroll-snap-type: mandatory;
+  overflow-y: scroll;
+  background: var(--bg-surface);
+}
+
+.circle a {
+  margin: var(--space-12);
+  display: block;
+  text-align: center;
+  font-size: 150%;
+  margin: var(--space-16) 0;
+  padding: var(--space-8) 0;
+}
