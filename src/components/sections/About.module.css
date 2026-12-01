@@ -1,0 +1,39 @@
+.main {
+  margin: var(--space-2) var(--space-4);
+}
+
+.row {
+  display: flex;
+  flex-direction: row;
+  margin-bottom: var(--space-8);
+  align-items: center;
+  justify-content: center;
+}
+
+.reverse {
+  flex-direction: row-reverse;
+}
+
+.row > * {
+  flex: 1;
+  /* align-self: center; */
+  padding: 0 var(--space-4);
+}
+
+.row .text p {
+  line-height: 1.8;
+}
+
+.row figure {
+  max-width: 60dvw;
+}
+
+@media (max-width: 1024px) {
+  .row {
+    flex-direction: column;
+  }
+
+  .row figure {
+    margin-top: var(--space-8);
+  }
+}
