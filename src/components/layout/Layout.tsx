@@ -8,7 +8,7 @@ import { WIP } from "../layout/WIP";
 export function Layout() {
   return (
     <>
-      <WIP></WIP>
+      {/* <WIP></WIP> */}
       <div className="container">
         <Header />
         <ViewTransition>

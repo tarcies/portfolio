@@ -19,7 +19,7 @@ export function Header() {
 
   return (
     <header>
-      <Navbar routes={titles} activePath={path} />
+      {path !== "/" && <Navbar routes={titles} activePath={path} />}
       <div className={styles.header}>
         <div className={styles["header-title"]}>
           <p className={styles["system-label"]}>TARCIES.DEV</p>

@@ -1,23 +1,58 @@
+@keyframes scale-center {
+  0%,
+  100% {
+    transform: scale(0.5);
+    opacity: 0.6;
+  }
+  50% {
+    transform: scale(3);
+    opacity: 1;
+  }
+}
+
 .circle {
+  display: flex;
+  flex-direction: column;
   aspect-ratio: 1;
+
   max-width: 600px;
   width: 40dvw;
+  max-height: 600px;
+  height: 40dvw;
+
+  background: var(--bg-surface);
   border: 6px solid var(--border);
   border-radius: var(--radius-full);
+
   align-self: center;
   justify-self: center;
-  margin: var(--space-12);
+
+  padding: 20dvh 0;
+
+  overflow-y: auto;
   scrollbar-width: none;
-  scroll-snap-type: mandatory;
-  overflow-y: scroll;
-  background: var(--bg-surface);
+  scroll-behavior: smooth;
+  scroll-snap-type: y mandatory;
+
+  @media (max-width: 1024px) {
+    padding: 10dvh 0;
+    width: 80dvw;
+    height: 80dvw;
+  }
 }
 
 .circle a {
-  margin: var(--space-12);
-  display: block;
-  text-align: center;
-  font-size: 150%;
-  margin: var(--space-16) 0;
-  padding: var(--space-8) 0;
+  display: grid;
+  place-items: center;
+  flex: 0 0 200px;
+  height: 200px;
+  scroll-snap-align: center;
+  animation: scale-center linear both !important;
+  animation-timeline: view(block) !important;
+
+  @media (max-width: 1024px) {
+    flex: 0 0 150px;
+    height: 150px;
+    scale: 0.8;
+  }
 }
