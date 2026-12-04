@@ -1,0 +1,8 @@
+.icon:hover a span svg g:last-child {
+  fill: var(--bg-elevated) !important;
+}
+
+.icon a span svg {
+  border: 2px solid var(--accent);
+  border-radius: var(--radius-md);
+}

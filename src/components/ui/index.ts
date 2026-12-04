@@ -4,7 +4,7 @@ export { Gap } from "./Gap";
 export { ProjectCard } from "./ProjectCard";
 export { ProjectModal } from "./ProjectModal";
 export { ProgressBar } from "./ProgressBar";
-export { SocialLinks } from "./SocialLinks";
+export { SocialIcon } from "./SocialIcon";
 export { TextBlock } from "./TextBlock";
 export { ImageBlock } from "./ImageBlock";
 export { CodeBlock } from "./CodeBlock";
