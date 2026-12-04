@@ -4,11 +4,11 @@ export function WIP() {
   return (
     <div className={styles.wip}>
       <div className={styles.text}>
-        <p className="display">{"WORK IN PROGRESS"}</p>
-        <p className="h2">
+        <p className="body">{"WORK IN PROGRESS"}</p>
+        <span className="body">
           {"In the meantime, checkout my "}
           <a href="https://ds.tarcies.dev">Design System</a>
-        </p>
+        </span>
       </div>
     </div>
   );

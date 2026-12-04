@@ -1,12 +1,7 @@
 .wip {
-  position: fixed;
-  width: 100vw;
-  left: 0;
-  right: 0;
-  top: 50%;
-  transform: translateY(-50%);
+  position: relative;
+  width: 100%;
   z-index: 1000;
-  padding: var(--space-8) 0;
 
   text-align: center;
   background-image: url("../../assets/wip.png");
@@ -16,10 +11,19 @@
 }
 
 .wip .text {
-  background-color: var(--bg-base);
-  padding: var(--space-12);
+  background-color: var(--bg-elevated);
+  display: inline-flex;
+  align-items: center;
+  padding: var(--space-1) var(--space-12);
+  gap: var(--space-16);
 }
 
 .wip .text p {
-  margin: var(--space-3) 0;
+  font-size: 28px;
+  font-weight: 900;
+}
+
+.wip .text span {
+  font-size: 20px;
+  font-weight: 500;
 }

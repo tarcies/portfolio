@@ -15,14 +15,13 @@ html {
   flex-direction: column;
   min-height: 100dvh;
   width: 100%;
-  padding: var(--space-10) 0;
 }
 
 .container {
   width: 1200px;
   max-width: 100%;
   margin: 0 auto;
-  padding: 0 var(--space-6);
+  padding: var(--space-10) var(--space-6);
 }
 
 .grid {

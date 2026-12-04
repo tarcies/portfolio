@@ -3,12 +3,12 @@ import { ViewTransition } from "react";
 import { Outlet } from "react-router";
 import { Header } from "./Header";
 import { Footer } from "./Footer";
-import { WIP } from "../layout/WIP";
+import { WIP } from ".";
 
 export function Layout() {
   return (
     <>
-      {/* <WIP></WIP> */}
+      <WIP></WIP>
       <div className="container">
         <Header />
         <ViewTransition>
