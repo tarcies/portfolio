@@ -1,6 +1,6 @@
 import { Gap } from "../ui";
 import styles from "./Footer.module.css";
-import { FaGithub, FaLinkedin } from "react-icons/fa";
+import { SocialIcon } from "../ui";
 
 export function Footer() {
   return (
@@ -18,12 +18,8 @@ export function Footer() {
             <p>© 2026 tarcies. All rights reserved.</p>
           </div>
           <div className={styles["footer-links"]}>
-            <a href="https://github.com/tarcies">
-              <FaGithub></FaGithub>
-            </a>
-            <a href="https://linkedin.com/in/tarcies/">
-              <FaLinkedin></FaLinkedin>
-            </a>
+            <SocialIcon url="https://github.com/tarcies" />
+            <SocialIcon url="https://linkedin.com/in/tarcies/" />
           </div>
         </div>
       </footer>
