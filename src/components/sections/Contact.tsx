@@ -1,8 +1,11 @@
-import { SocialIcon } from "../ui";
+import { SocialIcon, Input, Button } from "../ui";
 import styles from "./Contact.module.css";
 
-// TODO: Merge contact and socials?
 const SOCIALS = [
+  {
+    name: "Email",
+    url: "mailto:me@tarcies.dev",
+  },
   {
     name: "GitHub",
     url: "https://github.com/tarcies",
@@ -11,43 +14,54 @@ const SOCIALS = [
     name: "LinkedIn",
     url: "https://linkedin.com/in/tarcies/",
   },
+  {
+    name: "Credly",
+    url: "https://www.credly.com/users/tereza-prochazkova/",
+  },
 ];
 
 export function Contact() {
   const text = (
     <div className={styles.text}>
       <p className="display">{"Get in Touch"}</p>
-      <p className="h2">{"I'd like to hear from you"}</p>
       <p className="body">
-        {
-          "Lorem ipsum dolor sit amet consectetur adipiscing elit anim officia quo animi"
-        }
+        I've just finished my Bachelor of ICT and I'm ready to start straight
+        away, with full Australian work rights until Dec 2028.
       </p>
-    </div>
-  );
-  const contact = (
-    <div className={styles.contact}>
-      <p>{"me@tarcies.dev"}</p>
-      <p>{"0405 *** 559"}</p>
+      <p className="body">
+        If you have a role or a project that needs a developer, I'd love to hear
+        from you.
+      </p>
     </div>
   );
   const socials = (
     <div className={styles.socials}>
       {SOCIALS.map((s) => (
-        <div className={styles["social-row"]}>
-          <span className="h2">{s.name}</span>
-          <SocialIcon url={s.url} />
-        </div>
+        <a href={s.url}>
+          <div className={styles["social-row"]}>
+            <p className="h2">{s.name}</p>
+            <SocialIcon url={s.url} />
+          </div>
+        </a>
       ))}
     </div>
   );
+
   const form = (
-    <div className={`display ${styles.form}`}>{"/* FORM SOON */"}</div>
+    <div className={styles.form}>
+      <p className="h1">Contact Me</p>
+      <form>
+        <Input id="name" label="// Name" />
+        <Input id="email" label="// Email" type="email" />
+        <Input id="message" label="// Message" type="textarea" />
+        <Button disabled>/*SOON*/</Button>
+      </form>
+    </div>
   );
+
   return (
     <div className={styles.page}>
       {text}
-      {contact}
       {socials}
       {form}
     </div>
