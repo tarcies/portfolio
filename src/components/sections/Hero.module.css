@@ -43,17 +43,20 @@
 }
 
 .circle a {
-  display: grid;
-  place-items: center;
   flex: 0 0 200px;
   height: 200px;
+  display: grid;
+  place-items: center;
   scroll-snap-align: center;
-  animation: scale-center linear both !important;
-  animation-timeline: view(block) !important;
 
   @media (max-width: 1024px) {
     flex: 0 0 150px;
     height: 150px;
     scale: 0.8;
   }
+}
+
+.circle a span {
+  animation: scale-center linear both !important;
+  animation-timeline: view(block) !important;
 }

@@ -6,7 +6,9 @@ export function Hero() {
   return (
     <div className={styles.circle}>
       {Object.entries(pages).map(([key, value]) => (
-        <Link to={key}>{value}</Link>
+        <Link to={key}>
+          <span>{value}</span>
+        </Link>
       ))}
     </div>
   );
