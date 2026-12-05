@@ -92,7 +92,6 @@
   --accent-hover: var(--purple-200);
   --accent-active: var(--purple-700);
   --accent-dim: color-mix(in srgb, var(--purple-800) 20%, transparent);
-  --accent-text: var(--purple-300);
 
   --success: var(--green-500);
   --warning: var(--amber-500);
@@ -151,9 +150,9 @@
   --text-muted: var(--gray-600);
 
   --accent: var(--purple-600);
-  --accent-hover: var(--purple-700);
+  --accent-hover: var(--purple-800);
+  --accent-active: var(--purple-300);
   --accent-dim: color-mix(in srgb, var(--purple-100) 20%, transparent);
-  --accent-text: var(--purple-600);
 
   --success-dim: color-mix(in srgb, var(--green-100) 20%, transparent);
   --warning-dim: color-mix(in srgb, var(--amber-100) 20%, transparent);
