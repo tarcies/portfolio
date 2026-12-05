@@ -28,6 +28,7 @@
   justify-self: center;
 
   padding: 20dvh 0;
+  margin: 5dvh 0;
 
   overflow-y: auto;
   scrollbar-width: none;

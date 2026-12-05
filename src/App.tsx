@@ -10,6 +10,16 @@ import {
   Contact,
 } from "./components/sections";
 
+export const pages: Record<string, string> = {
+  "/": "Home",
+  "/about": "About Me",
+  "/projects": "Projects",
+  // "/experience": "Experience",
+  // "/skills": "Skills",
+  // "/testimonials": "Testimonials",
+  "/contact": "Contact",
+};
+
 function App() {
   return (
     <Routes>

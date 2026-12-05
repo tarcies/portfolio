@@ -3,23 +3,14 @@ import { Navbar } from "./Navbar";
 import { ThemeToggle } from "./ThemeToggle";
 import { TextBlock } from "../ui";
 import { useLocation } from "react-router";
+import { pages } from "../../App";
 
 export function Header() {
-  const path = useLocation().pathname;
-
-  const titles: Record<string, string> = {
-    "/": "Home",
-    "/about": "About Me",
-    "/projects": "Projects",
-    "/experience": "Experience",
-    "/skills": "Skills",
-    "/testimonials": "Testimonials",
-    "/contact": "Contact",
-  };
+  const currPath = useLocation().pathname;
 
   return (
     <header>
-      {path !== "/" && <Navbar routes={titles} activePath={path} />}
+      {currPath !== "/" && <Navbar activePath={currPath} />}
       <div className={styles.header}>
         <div className={styles["header-title"]}>
           <p className={styles["system-label"]}>TARCIES.DEV</p>
@@ -36,7 +27,9 @@ export function Header() {
           <ThemeToggle />
         </div>
       </div>
-      {path !== "/" && <TextBlock title={titles[path] || "Page Not Found"} />}
+      {currPath !== "/" && (
+        <TextBlock title={pages[currPath] || "Page Not Found"} />
+      )}
     </header>
   );
 }

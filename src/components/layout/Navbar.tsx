@@ -1,17 +1,12 @@
 import styles from "./Navbar.module.css";
 import { Link } from "react-router";
+import { pages } from "../../App";
 
-export function Navbar({
-  routes,
-  activePath,
-}: {
-  routes: Record<string, string>;
-  activePath: string;
-}) {
+export function Navbar({ activePath }: { activePath: string }) {
   return (
     <nav className={`${styles.navigation} h2`}>
       <ul>
-        {Object.entries(routes).map(([key, value]) => (
+        {Object.entries(pages).map(([key, value]) => (
           <li key={key}>
             <Link
               to={key}
