@@ -16,7 +16,7 @@
 .project-card-wrapper {
   margin: 8px;
   padding: 2px;
-  background: var(--bg-surface);
+  background: var(--surface);
   border-radius: var(--radius-lg);
 }
 
@@ -25,10 +25,10 @@
   animation: spin 4s linear infinite;
   background: conic-gradient(
     from var(--a),
-    var(--accent-glow),
-    var(--bg-surface),
-    var(--bg-surface),
-    var(--accent-glow)
+    var(--accent-hover),
+    var(--surface),
+    var(--surface),
+    var(--accent-hover)
   );
 }
 

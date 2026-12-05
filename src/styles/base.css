@@ -34,7 +34,7 @@ html {
 .card {
   overflow: hidden;
   padding: var(--space-6);
-  background-color: var(--bg-surface);
+  background-color: var(--surface);
   border: 2px solid var(--border);
   border-radius: var(--radius-lg);
 }
@@ -61,8 +61,8 @@ input:-webkit-autofill,
 input:-webkit-autofill:hover,
 input:-webkit-autofill:focus,
 input:-webkit-autofill:active {
-  -webkit-box-shadow: 0 0 0px 1000px var(--bg-elevated) inset !important;
-  box-shadow: 0 0 0px 1000px var(--bg-elevated) inset !important;
+  -webkit-box-shadow: 0 0 0px 1000px var(--surface-raised) inset !important;
+  box-shadow: 0 0 0px 1000px var(--surface-raised) inset !important;
 
   -webkit-text-fill-color: var(--text-secondary) !important;
 }

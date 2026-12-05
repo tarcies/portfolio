@@ -11,7 +11,7 @@ interface input {
 export function SocialIcon({
   url,
   fgColor = "var(--text-primary)",
-  bgColor = "var(--bg-base)",
+  bgColor = "var(--surface-raised)",
   borderRadius = "var(--radius-md)",
 }: input) {
   return (

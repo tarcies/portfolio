@@ -8,10 +8,12 @@
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+
+  border-bottom: 2px solid var(--border-input);
 }
 
 .wip .text {
-  background-color: var(--bg-elevated);
+  background-color: var(--surface);
   display: inline-flex;
   align-items: center;
   padding: var(--space-1) var(--space-12);

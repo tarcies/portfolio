@@ -20,7 +20,7 @@
   max-height: 600px;
   height: 40dvw;
 
-  background: var(--bg-surface);
+  background: var(--surface);
   border: 6px solid var(--border);
   border-radius: var(--radius-full);
 

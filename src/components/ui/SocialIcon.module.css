@@ -1,5 +1,5 @@
 .icon:hover a span svg g:last-child {
-  fill: var(--bg-elevated) !important;
+  fill: var(--surface-hover) !important;
 }
 
 .icon a span svg {

@@ -33,14 +33,14 @@
 .btn-ghost {
   color: var(--text-secondary);
   background-color: transparent;
-  border: 1px solid var(--border);
+  border: 1px solid var(--text-secondary);
 }
 
 .btn-ghost:hover,
 .btn-ghost:focus {
   color: var(--text-primary);
-  background-color: var(--bg-elevated);
-  border: 1px solid var(--border);
+  background-color: var(--surface-hover);
+  border: 1px solid var(--text-primary);
 }
 
 .btn-outline {
@@ -67,16 +67,16 @@
 
 .btn-theme-toggle {
   color: var(--text-secondary);
-  background-color: var(--bg-surface);
+  background-color: var(--surface);
   border: 2px solid var(--border);
 }
 
 .btn-theme-toggle:hover {
-  background-color: var(--bg-subtle);
-  border: 2px solid var(--border-hover);
+  background-color: var(--surface-hover);
+  border: 2px solid var(--border);
 }
 
 .btn-theme-toggle:active {
-  background-color: var(--bg-elevated);
+  background-color: var(--surface-raised);
   border: 2px solid var(--border);
 }

@@ -18,8 +18,8 @@
 
 .badge-muted {
   color: var(--text-secondary);
-  background-color: var(--bg-dim);
-  border-color: var(--text-muted);
+  background-color: var(--surface-raised);
+  border-color: var(--text-secondary);
 }
 
 .badge-success {

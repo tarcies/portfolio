@@ -9,6 +9,6 @@ figcaption.code-file-name {
 .code {
   font-size: 13px;
   padding-top: var(--space-10) !important;
-  border: 2px solid var(--bg-elevated);
+  border: 2px solid var(--border);
   border-radius: var(--radius-md);
 }
