@@ -4,7 +4,11 @@
   margin-bottom: var(--space-4);
 }
 
-.header-title p span {
+.header-title a {
+  color: var(--text-primary) !important;
+}
+
+.header-title a span {
   color: var(--accent);
   padding: 0;
 }

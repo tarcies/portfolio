@@ -2,7 +2,7 @@ import styles from "./Header.module.css";
 import { Navbar } from "./Navbar";
 import { ThemeToggle } from "./ThemeToggle";
 import { TextBlock } from "../ui";
-import { useLocation } from "react-router";
+import { Link, useLocation } from "react-router";
 import { pages } from "../../App";
 
 export function Header() {
@@ -13,8 +13,11 @@ export function Header() {
       {currPath !== "/" && <Navbar activePath={currPath} />}
       <div className={styles.header}>
         <div className={styles["header-title"]}>
-          <p className={styles["system-label"]}>TARCIES.DEV</p>
-          <p className="display">Portfolio</p>
+          <p className={styles["system-label"]}>PORTFOLIO</p>
+          <Link to={"/"} className="display">
+            tarcies<span>.</span>dev
+          </Link>
+          <p className="display"></p>
           <div className={`label ${styles["header-meta"]}`}>
             <span>B.ICT // </span>
             <span>Junior Web Dev // </span>
