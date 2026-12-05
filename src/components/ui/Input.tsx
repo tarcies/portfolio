@@ -13,12 +13,20 @@ export function Input({ id, label, type = "text", placeholder }: input) {
       <label htmlFor={id} className={`label ${styles["input-label"]}`}>
         {label}
       </label>
-      <input
-        type={type}
-        id={id}
-        className={styles.input}
-        {...(placeholder && { placeholder: placeholder })}
-      />
+      {type === "textarea" ? (
+        <textarea
+          id={id}
+          className={styles.input}
+          {...(placeholder && { placeholder: placeholder })}
+        ></textarea>
+      ) : (
+        <input
+          type={type}
+          id={id}
+          className={styles.input}
+          {...(placeholder && { placeholder: placeholder })}
+        />
+      )}
     </div>
   );
 }
