@@ -1,5 +1,5 @@
-import { ImageBlock, TextBlock } from "../ui";
 import styles from "./About.module.css";
+import { ImageBlock, TextBlock } from "../ui";
 
 export function About() {
   return (
@@ -30,16 +30,16 @@ export function About() {
           (Arduino, soldering), which have earned me 1st place in a regional
           microcontroller competition.
         </TextBlock>
-        <ImageBlock src="machovka.jpg" aspectRatio="4/5"></ImageBlock>
+        <ImageBlock src="about/machovka.jpg" aspectRatio="4/5"></ImageBlock>
       </div>
       <div className={`${styles.row} ${styles.reverse}`}>
         <TextBlock level="h2" title="University" className={styles.text}>
-          I passed with honours, obtained an IELTS overall band score of 7.5,
-          and continued my studies at the University of the Sunshine Coast in
-          Australia. Here, the key areas of study include OOP programming,
-          database design, computer networks, cybersecurity, system analysis and
-          design, data science and visualisation using R and Power BI, and
-          project management.
+          I passed my high school with honours, obtained an IELTS overall band
+          score of 7.5, and continued my studies at the University of the
+          Sunshine Coast in Australia. Here, the key areas of study include OOP
+          programming, database design, computer networks, cybersecurity, system
+          analysis and design, data science and visualisation using R and Power
+          BI, and project management.
           <br />
           <br />
           I've earned industry certifications from Cisco, Microsoft, and ITS,
@@ -50,18 +50,21 @@ export function About() {
           high-value client. This Novemeber, I finished my studies with GPA
           6.8/7.
         </TextBlock>
-        <ImageBlock src="unisc.jpg" aspectRatio="6/7"></ImageBlock>
+        <ImageBlock src="about/unisc.jpg" aspectRatio="4/5"></ImageBlock>
       </div>
-      <div className={`${styles.row}`}>
+      <div className={`${styles.row} ${styles.column}`}>
         <TextBlock level="h2" title="Hobbies" className={styles.text}>
           In my spare time, I enjoy 3D modelling with Blender, editing videos
           with DaVinci Resolve, 3D printing, and electrical engineering +
           soldering using different controllers, such as Arduino, ESP32, and
           Raspberry Pi.
         </TextBlock>
-      </div>
-      <div className={`${styles.row}`}>
-        <ImageBlock src="hardware.jpg" aspectRatio="13/7"></ImageBlock>
+        <div className={styles.gallery}>
+          <ImageBlock src="about/hardware.jpg" aspectRatio="10/7"></ImageBlock>
+          <ImageBlock src="about/tea.png" aspectRatio="10/7"></ImageBlock>
+          <ImageBlock src="about/pomo1.jpg" aspectRatio="10/7"></ImageBlock>
+          <ImageBlock src="about/pomo2.jpg" aspectRatio="10/7"></ImageBlock>
+        </div>
       </div>
     </div>
   );
