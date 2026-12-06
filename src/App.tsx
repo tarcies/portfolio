@@ -3,6 +3,7 @@ import { Layout } from "./components/layout/Layout";
 import {
   Hero,
   About,
+  Resume,
   Projects,
   Experience,
   Skills,
@@ -12,6 +13,7 @@ import {
 
 export const pages: Record<string, string> = {
   "/": "Home",
+  "/resume": "Resume",
   "/about": "About Me",
   "/projects": "Projects",
   // "/experience": "Experience",
@@ -26,6 +28,7 @@ function App() {
       <Route element={<Layout />}>
         <Route index element={<Hero />} />
         <Route path="about" element={<About />} />
+        <Route path="resume" element={<Resume />} />
         <Route path="projects" element={<Projects />} />
         <Route path="experience" element={<Experience />} />
         <Route path="skills" element={<Skills />} />
