@@ -44,36 +44,38 @@
 .btn-ghost {
   color: var(--text-secondary);
   background-color: transparent;
-  border: 1px solid var(--text-secondary);
+  border: 2px solid var(--text-secondary);
 }
 
 .btn-ghost:hover,
 .btn-ghost:focus {
   color: var(--text-primary);
   background-color: var(--surface-hover);
-  border: 1px solid var(--text-primary);
+  border: 2px solid var(--text-primary);
 }
 
 .btn-outline {
   color: var(--accent);
   background-color: transparent;
-  border: 1px solid var(--accent-dim);
+  border: 2px solid var(--accent);
 }
 
 .btn-outline:hover,
 .btn-outline:focus {
   background-color: var(--accent-dim);
+  border: 2px solid var(--accent-active);
 }
 
 .btn-danger {
   color: var(--danger);
   background-color: transparent;
-  border: 1px solid var(--danger);
+  border: 2px solid var(--danger);
 }
 
 .btn-danger:hover,
 .btn-danger:focus {
   background-color: var(--danger-dim);
+  border: 2px solid var(--danger);
 }
 
 .btn-theme-toggle {
