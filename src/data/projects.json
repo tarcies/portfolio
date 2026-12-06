@@ -1,13 +1,14 @@
 [
   {
     "id": 1,
-    "name": "Test Project",
-    "desc": "This is a test project to showcase the project card.",
-    "tech": ["Next.js", "TypeScript", "PostgreSQL"],
-    "btext": "In Progress",
-    "btype": "warn",
-    "progress": 96,
-    "images": ["thumbnail.jpg", "71546.jpg", "81452.jpg"],
+    "name": "Design System",
+    "desc": "Standardised and reusable UI components and design tokens",
+    "tech": ["HTML", "CSS", "JavaScript"],
+    "btext": "Done",
+    "btype": "success",
+    "progress": 100,
+    "images": ["thumbnail.jpg", "1.jpg", "2.jpg", "3.jpg"],
+    "link": "https://ds.tarcies.dev",
     "text": [
       {
         "subtitle": "About",
@@ -25,13 +26,14 @@
   },
   {
     "id": 2,
-    "name": "Test Project",
+    "name": "Portfolio",
     "desc": "This is a test project to showcase the project card",
-    "tech": ["Next.js", "PostgreSQL"],
-    "btext": "Cancelled",
-    "btype": "danger",
-    "progress": 12,
-    "images": ["thumbnail.jpg"]
+    "tech": ["React", "CSS", "TypeScript"],
+    "btext": "In Progress",
+    "btype": "warn",
+    "progress": 75,
+    "images": ["thumbnail.jpg"],
+    "link": "https://tarcies.dev"
   },
   {
     "id": 3,
@@ -42,6 +44,7 @@
     "btype": "muted",
     "progress": 30,
     "images": ["thumbnail.jpg"],
+    "link": "",
     "text": [
       {
         "subtitle": "About",
@@ -58,6 +61,7 @@
     "btype": "success",
     "progress": 100,
     "images": ["thumbnail.jpg"],
+    "link": "",
     "text": [
       {
         "subtitle": "About",
@@ -74,6 +78,7 @@
     "btype": "info",
     "progress": 76,
     "images": ["thumbnail.jpg"],
+    "link": "",
     "text": [
       {
         "subtitle": "About",
