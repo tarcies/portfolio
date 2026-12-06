@@ -19,6 +19,7 @@ export interface Project {
   btype: input["type"];
   progress: number;
   images?: Array<string>;
+  link?: string;
   text?: Array<Text>;
 }
 

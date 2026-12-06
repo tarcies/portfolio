@@ -1,6 +1,6 @@
 import styles from "./ProjectModal.module.css";
 import type { Project } from "../sections/Projects";
-import { Badge, Gap, TextBlock, ProgressBar, ImageBlock } from ".";
+import { Badge, Gap, TextBlock, ProgressBar, ImageBlock, Button } from ".";
 
 export function ProjectModal({
   project,
@@ -40,6 +40,15 @@ export function ProjectModal({
             </ProgressBar>
           </div>
         </div>
+        {project.link && project.link !== "" && (
+          <div className={styles.link}>
+            <a href={project.link}>
+              <Button variant="outline" className="h2">
+                {project.link}
+              </Button>
+            </a>
+          </div>
+        )}
         <div className={styles.text}>
           {project.text?.map((t) => (
             <div key={t.subtitle}>

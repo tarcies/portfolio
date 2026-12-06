@@ -81,6 +81,12 @@
   align-self: center;
 }
 
+.link a button {
+  display: block;
+  padding: var(--space-4);
+  width: 100%;
+}
+
 @keyframes fadeIn {
   from {
     opacity: 0;
