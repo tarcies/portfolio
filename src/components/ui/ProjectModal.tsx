@@ -31,14 +31,10 @@ export function ProjectModal({
             />
           ))}
         </div>
-        <div className={styles.status}>
-          <div className={styles.progress}>
-            <ProgressBar progress={project.progress}>
-              <div
-                className={`h1 ${styles.label}`}
-              >{`${project.progress}%`}</div>
-            </ProgressBar>
-          </div>
+        <div className={styles.progress}>
+          <ProgressBar progress={project.progress}>
+            <div className={`h1 ${styles.label}`}>{`${project.progress}%`}</div>
+          </ProgressBar>
         </div>
         {project.link && project.link !== "" && (
           <div className={styles.link}>
@@ -55,7 +51,7 @@ export function ProjectModal({
               <TextBlock level="h2" title={t.subtitle}>
                 {t.body}
               </TextBlock>
-              <Gap height="var(--space-10 )"></Gap>
+              <Gap className={styles["text-gap"]}></Gap>
             </div>
           ))}
         </div>

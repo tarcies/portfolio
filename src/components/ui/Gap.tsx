@@ -1,3 +1,14 @@
-export function Gap({ height }: { height: string }) {
-  return <div style={{ height: height }}></div>;
+export function Gap({
+  height,
+  className,
+}: {
+  height?: string;
+  className?: string;
+}) {
+  return (
+    <div
+      style={{ height: height && height }}
+      className={className && className}
+    ></div>
+  );
 }
