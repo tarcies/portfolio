@@ -1,5 +1,5 @@
-import { SocialIcon, Input, Button } from "../ui";
 import styles from "./Contact.module.css";
+import { SocialIcon, Input, Button } from "../ui";
 
 const SOCIALS = [
   {
@@ -17,6 +17,10 @@ const SOCIALS = [
   {
     name: "Credly",
     url: "https://www.credly.com/users/tereza-prochazkova/",
+  },
+  {
+    name: "WakaTime",
+    url: "https://wakatime.com/@tarcies",
   },
 ];
 
