@@ -19,7 +19,6 @@ export function Header() {
           </Link>
           <p className="display"></p>
           <div className={`label ${styles["header-meta"]}`}>
-            <span>B.ICT // </span>
             <span>Junior Web Dev // </span>
             <span>React.js • </span>
             <span>TypeScript • </span>

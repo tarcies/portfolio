@@ -4,6 +4,10 @@
   margin-bottom: var(--space-4);
 }
 
+.header-title {
+  max-width: min-content;
+}
+
 .header-title a {
   color: var(--text-primary) !important;
 }
