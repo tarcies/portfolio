@@ -15,14 +15,14 @@
   flex-direction: column;
   aspect-ratio: 1;
 
-  max-width: 600px;
-  width: 40dvw;
-  max-height: 600px;
-  height: 40dvw;
-
   background: var(--surface);
   border: 6px solid var(--border);
   border-radius: var(--radius-full);
+
+  width: 80dvw;
+  max-width: 600px;
+  height: 80dvh;
+  max-height: 600px;
 
   align-self: center;
   justify-self: center;
@@ -36,23 +36,46 @@
   scroll-snap-type: y mandatory;
 
   @media (max-width: 1024px) {
-    padding: 10dvh 0;
-    width: 80dvw;
-    height: 80dvw;
+    padding: 0;
+    width: 100dvw;
+    max-width: 400px;
+    height: 100dvw;
+    max-height: 400px;
+  }
+
+  @media (max-width: 512px) {
+    padding: 40dvw 0;
   }
 }
 
 .circle a {
-  flex: 0 0 200px;
-  height: 200px;
+  flex: 0 0 min(18dvh, 600px);
+  height: min(18dvh, 600px);
   display: grid;
   place-items: center;
   scroll-snap-align: center;
+  font-size: 22px;
 
   @media (max-width: 1024px) {
-    flex: 0 0 150px;
-    height: 150px;
-    scale: 0.8;
+    flex: 0 0 16dvw;
+    height: 16dvw;
+    font-size: 20px;
+  }
+
+  @media (max-width: 720px) {
+    flex: 0 0 20dvw;
+    height: 20dvw;
+    font-size: 18px;
+  }
+
+  @media (max-width: 512px) {
+    flex: 0 0 30dvw;
+    height: 30dvw;
+    font-size: 16px;
+  }
+
+  @media (max-width: 400px) {
+    font-size: 14px;
   }
 }
 
