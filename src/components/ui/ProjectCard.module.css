@@ -72,6 +72,7 @@
   height: 30dvh;
   max-height: 300px;
   object-fit: cover;
+  background-color: var(--border);
   border: 2px solid var(--border);
   border-radius: var(--radius-md);
 }
