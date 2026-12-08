@@ -13,13 +13,19 @@ export function ProjectModal({
   return (
     <div className={styles.backdrop} onClick={() => setSelectedItem(null)}>
       <div className={`card ${styles.card}`}>
-        <div className={styles.badge}>
-          <Badge type={project.btype}>{project.btext}</Badge>
-        </div>
-        <div className={styles.title}>
-          <p className="display">{project.name}</p>
-          <div className={`${styles.tech} label`}>
-            {project.tech.join(" · ")}
+        <div className={styles.header}>
+          <div className={styles.badge} style={{ opacity: "0" }}>
+            {/* Balances flexbox and aligns the title to center */}
+            <Badge type={project.btype}>{project.btext}</Badge>
+          </div>
+          <div className={styles.title}>
+            <p className="display">{project.name}</p>
+            <div className={`${styles.tech} label`}>
+              {project.tech.join(" · ")}
+            </div>
+          </div>
+          <div className={styles.badge}>
+            <Badge type={project.btype}>{project.btext}</Badge>
           </div>
         </div>
         <div className={styles.gallery}>

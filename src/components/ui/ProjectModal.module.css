@@ -24,14 +24,12 @@
   scrollbar-width: none;
 }
 
-.badge {
-  transform: scale(1.5);
-  position: absolute;
-  align-self: flex-end;
-  z-index: 1000;
+.header {
+  display: flex;
 }
 
 .title {
+  width: 100%;
   transform: scale(0.8);
   text-align: center;
 }
@@ -39,6 +37,13 @@
 .title .tech {
   font-size: 1rem;
   line-height: 2;
+}
+
+.badge {
+  transform: scale(1.5);
+  display: inline;
+  width: fit-content;
+  z-index: 1000;
 }
 
 .gallery {
