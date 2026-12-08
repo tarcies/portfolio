@@ -15,12 +15,16 @@ const SOCIALS = [
     url: "https://linkedin.com/in/tarcies/",
   },
   {
+    name: "WakaTime",
+    url: "https://wakatime.com/@tarcies",
+  },
+  {
     name: "Credly",
     url: "https://www.credly.com/users/tereza-prochazkova/",
   },
   {
-    name: "WakaTime",
-    url: "https://wakatime.com/@tarcies",
+    name: "TryHackMe",
+    url: "https://tryhackme.com/p/tarcies",
   },
 ];
 
