@@ -25,3 +25,12 @@
   align-self: center;
   justify-self: end;
 }
+
+@media (max-width: 1024px) {
+  .header {
+    display: flex;
+    justify-content: space-between;
+    overflow: hidden;
+    flex-wrap: wrap;
+  }
+}
