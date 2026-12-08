@@ -14,7 +14,7 @@ export function ProjectModal({
     <div className={styles.backdrop} onClick={() => setSelectedItem(null)}>
       <div className={`card ${styles.card}`}>
         <div className={styles.header}>
-          <div className={styles.badge} style={{ opacity: "0" }}>
+          <div className={`${styles.badge} ${styles["badge-offset"]}`}>
             {/* Balances flexbox and aligns the title to center */}
             <Badge type={project.btype}>{project.btext}</Badge>
           </div>
