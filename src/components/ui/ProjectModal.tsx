@@ -1,6 +1,7 @@
 import styles from "./ProjectModal.module.css";
 import type { Project } from "../sections/Projects";
 import { Badge, Gap, TextBlock, ProgressBar, ImageBlock, Button } from ".";
+import { useEffect, useRef } from "react";
 
 export function ProjectModal({
   project,
@@ -10,6 +11,26 @@ export function ProjectModal({
   setSelectedItem: Function;
 }) {
   if (!project) return null;
+
+  const gallery = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const el = gallery.current;
+    if (!el) return;
+
+    const handleWheel = (e: WheelEvent) => {
+      if (e.deltaY === 0) return null;
+      e.preventDefault();
+      el.scrollLeft += ((e.deltaY / 100) ^ 0) * (el.clientWidth * 0.8);
+    };
+
+    el.addEventListener("wheel", handleWheel, { passive: false });
+
+    return () => {
+      el.removeEventListener("wheel", handleWheel);
+    };
+  }, []);
+
   return (
     <div className={styles.backdrop} onClick={() => setSelectedItem(null)}>
       <div className={`card ${styles.card}`}>
@@ -28,7 +49,7 @@ export function ProjectModal({
             <Badge type={project.btype}>{project.btext}</Badge>
           </div>
         </div>
-        <div className={styles.gallery}>
+        <div className={styles.gallery} ref={gallery}>
           {project.images?.map((i) => (
             <ImageBlock
               key={i}
