@@ -2,12 +2,12 @@
   {
     "id": 14,
     "name": "Portfolio",
-    "desc": "",
+    "desc": "You are here!",
     "tech": ["React", "CSS", "TypeScript"],
     "btext": "In Progress",
     "btype": "warn",
     "progress": 75,
-    "images": ["thumbnail.jpg"],
+    "images": ["thumbnail.jpg", "1.jpg", "2.jpg", "3.jpg", "4.jpg"],
     "link": "https://tarcies.dev",
     "text": [
       {
@@ -36,7 +36,7 @@
   {
     "id": 12,
     "name": "ReefWatch",
-    "desc": "",
+    "desc": "Marine conservation digital transformation that integrates Azure SQL and Azure Cosmos DB (NoSQL) with a Python application layer",
     "tech": ["Python", "MongoDB", "SQL"],
     "btext": "Done",
     "btype": "success",
@@ -55,15 +55,19 @@
     "link": "https://github.com/tarcies/reefwatch",
     "text": [
       {
-        "subtitle": "",
-        "body": ""
+        "subtitle": "Background",
+        "body": "ReefWatch is a fictional marine conservation organisation that manages a growing network of reef monitoring centres. ReefWatch focuses on protecting marine ecosystems through reef surveys, biodiversity monitoring, and environmental conservation. With 30+ monitoring stations, they faced challenges in managing survey records, field equipment, and partner organisation information consistently. ReefWatch invested in a cloud-based solution to unify operations. I built a proof-of-concept system for one monitoring station that integrates Azure SQL and Azure Cosmos DB (NoSQL) with a Python application layer."
+      },
+      {
+        "subtitle": "Functions",
+        "body": "Accept new marine survey records, store survey details, maintain equipment details, update equipment quantities when surveys are conducted, store partner organisations details, generate daily summaries (date, total surveys completed + costs, most frequently observed marine species, low-equipment alerts, store in Azure SQL, prevent duplicates), flask web interface, PDF generation for surveys, deployed to Azure App Service."
       }
     ]
   },
   {
     "id": 11,
     "name": "TrailHire",
-    "desc": "",
+    "desc": "An outdoor equipment rental app using Python for application, Flask for UI, and Redis for data storage",
     "tech": ["Python", "Flask", "Redis"],
     "btext": "Done",
     "btype": "success",
@@ -72,15 +76,19 @@
     "link": "https://github.com/tarcies/trailhire",
     "text": [
       {
-        "subtitle": "",
-        "body": ""
+        "subtitle": "About",
+        "body": "TrailHire is a demo app designed to help customers browse and select outdoor equipment for rent. It provides the company a fast, scalable, and secure system for managing user accounts and rental lists. The account management and equipment rental functionality was built using a key-value database (Redis) and Python for the application layer."
+      },
+      {
+        "subtitle": "Functions",
+        "body": "Store user account details, store an equipment rental list for each user, collect user details, store the account in Redis (hashed + salted password), login (validate the username and password), reset password with security questions; add, view, and remove equipment to/from  rental list; logout and return to main menu, log user actions, track quantites and return dates, raise alerts."
       }
     ]
   },
   {
     "id": 10,
-    "name": "Nod-Krai Edit",
-    "desc": "",
+    "name": "Nod-Krai AMV",
+    "desc": "An anime music video (AMV) featuring Genshin Impact's Nod-Krai region, with \"Salvation\" as the background music",
     "tech": ["DaVinci Resolve"],
     "btext": "Done",
     "btype": "success",
@@ -97,12 +105,22 @@
   {
     "id": 9,
     "name": "Pomogotchi",
-    "desc": "",
+    "desc": "A productivity device that combines the Pomodoro technique and the Tamagotchi concept, adding a playful element to focus and productivity",
     "tech": ["ESP32", "C/C++", "Soldering"],
     "btext": "Done",
     "btype": "success",
     "progress": 100,
-    "images": ["thumbnail.jpg"],
+    "images": [
+      "thumbnail.jpg",
+      "1.jpg",
+      "2.jpg",
+      "3.jpg",
+      "4.jpg",
+      "5.jpg",
+      "6.jpg",
+      "7.jpg",
+      "8.jpg"
+    ],
     "link": "https://youtu.be/RktscHebXC0",
     "text": [
       {
@@ -114,12 +132,20 @@
   {
     "id": 8,
     "name": "Earth's Voice",
-    "desc": "",
+    "desc": "An interactive web experience that aims to educate about the use and future of the relationship between sustainability and IoT devices",
     "tech": ["HTML", "CSS", "JavaScript"],
     "btext": "Done",
     "btype": "success",
     "progress": 100,
-    "images": ["thumbnail.jpg"],
+    "images": [
+      "thumbnail.jpg",
+      "1.jpg",
+      "2.jpg",
+      "3.jpg",
+      "4.jpg",
+      "5.jpg",
+      "6.jpg"
+    ],
     "link": "https://github.com/tarcies/earths-voice",
     "text": [
       {
@@ -131,12 +157,12 @@
   {
     "id": 7,
     "name": "IoT Home Security",
-    "desc": "",
+    "desc": "Reactive security solution that alerts homeowners when their property has been compromised using RFID reader/card, door access, and automatic locks",
     "tech": ["RaspberryPi", "Python"],
     "btext": "Done",
     "btype": "success",
     "progress": 100,
-    "images": ["thumbnail.jpg"],
+    "images": ["thumbnail.jpg", "1.jpg"],
     "link": "https://youtu.be/5JzplIAH10c",
     "text": [
       {
@@ -148,7 +174,7 @@
   {
     "id": 6,
     "name": "Mini Dungeon Game",
-    "desc": "",
+    "desc": "Dungeon-exploration game with multiple levels, each represented as a grid filled with treasures, mutants, traps, and potions",
     "tech": ["Java"],
     "btext": "Done",
     "btype": "success",
@@ -165,12 +191,12 @@
   {
     "id": 5,
     "name": "RC Glove Car",
-    "desc": "",
+    "desc": "An interactive experience where you control a car with hand gestures and movements using a fingerless glove",
     "tech": ["MicroBit", "C/C++", "3D Printing"],
     "btext": "Done",
     "btype": "success",
     "progress": 100,
-    "images": ["thumbnail.jpg"],
+    "images": ["thumbnail.jpg", "1.jpg", "2.jpg", "3.jpg"],
     "link": "https://youtu.be/nHbnyTUSN3o",
     "text": [
       {
@@ -182,12 +208,23 @@
   {
     "id": 4,
     "name": "Finding Atlantis Game Trailer",
-    "desc": "",
+    "desc": "Game trailer for a fictional game \"Finding Atlantis\" about discovering the lost city of Atlantis",
     "tech": ["Blender", "Unity", "DaVinci Resolve"],
     "btext": "Done",
     "btype": "success",
     "progress": 100,
-    "images": ["thumbnail.jpg"],
+    "images": [
+      "thumbnail.jpg",
+      "1.jpg",
+      "2.jpg",
+      "3.jpg",
+      "4.jpg",
+      "5.jpg",
+      "6.jpg",
+      "7.jpg",
+      "8.jpg",
+      "9.jpg"
+    ],
     "link": "https://youtu.be/xafbUZs_4oE",
     "text": [
       {
@@ -198,13 +235,21 @@
   },
   {
     "id": 3,
-    "name": "Bubble Tea Animation",
-    "desc": "",
+    "name": "Unofficial Product Commercial",
+    "desc": "A 3d-animated product commercial promoting \"Popping Bubble Tea\" from Lotus Peak (not affiliated)",
     "tech": ["Blender", "DaVinci Resolve"],
     "btext": "Done",
     "btype": "success",
     "progress": 100,
-    "images": ["thumbnail.jpg"],
+    "images": [
+      "thumbnail.jpg",
+      "1.jpg",
+      "2.jpg",
+      "3.jpg",
+      "4.jpg",
+      "5.jpg",
+      "6.jpg"
+    ],
     "link": "https://youtu.be/j5N_AfAOYZs",
     "text": [
       {
@@ -216,7 +261,7 @@
   {
     "id": 2,
     "name": "Dungeon Hunter",
-    "desc": "",
+    "desc": "RPG dungeon-crawler about exploring dungeons and obtaining rare gear inspired by Vault Hunters (Minecraft modpack)",
     "tech": ["C#", "Unity", "Blender"],
     "btext": "Done",
     "btype": "success",
@@ -252,7 +297,7 @@
   {
     "id": 1,
     "name": "Monopoly",
-    "desc": "",
+    "desc": "My take on the game Monopoly featuring Czech castles and forts, including functioning peer-to-peer multiplayer mode using Photon Fusion Engine",
     "tech": ["C#", "Unity", "Blender"],
     "btext": "Done",
     "btype": "success",
