@@ -46,6 +46,7 @@ export function ProjectCard({
         <ImageBlock
           src={`/projects/${id}/thumbnail.jpg`}
           className={styles["proj-img"]}
+          aspectRatio="8 / 5"
         ></ImageBlock>
       </div>
     </div>

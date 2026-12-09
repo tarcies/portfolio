@@ -27,18 +27,19 @@
 
 .header {
   display: flex;
-  white-space: wrap;
+  white-space: nowrap;
 }
 
 .title {
   width: 100%;
   text-align: center;
+  white-space: wrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .title p {
   font-size: clamp(1rem, 0.5vw + 1.5rem, 2rem);
-  overflow: hidden;
-  text-overflow: ellipsis;
   padding: var(--space-2) 0;
 }
 

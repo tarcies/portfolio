@@ -41,6 +41,10 @@ html {
   background-color: var(--surface);
   border: 2px solid var(--border);
   border-radius: var(--radius-lg);
+
+  @media (max-width: 720px) {
+    padding: var(--space-4);
+  }
 }
 
 a {
