@@ -1,6 +1,23 @@
 [
   {
-    "id": 1,
+    "id": 14,
+    "name": "Portfolio",
+    "desc": "",
+    "tech": ["React", "CSS", "TypeScript"],
+    "btext": "In Progress",
+    "btype": "warn",
+    "progress": 75,
+    "images": ["thumbnail.jpg"],
+    "link": "https://tarcies.dev",
+    "text": [
+      {
+        "subtitle": "",
+        "body": ""
+      }
+    ]
+  },
+  {
+    "id": 13,
     "name": "Design System",
     "desc": "Standardised and reusable UI components and design tokens",
     "tech": ["HTML", "CSS", "JavaScript"],
@@ -11,78 +28,241 @@
     "link": "https://ds.tarcies.dev",
     "text": [
       {
-        "subtitle": "About",
-        "body": "lorem ipsum dolor sit amet consectetur adipiscing elit et et dignissimos ullamco reprehenderit est distinctio soluta maxime officia vero harum dolor nulla molestias atque rerum officia laborum qui atque tempor reprehenderit nulla animi quo ducimus fuga adipiscing laborum ut labore facilis pariatur blanditiis atque incididunt mollit deleniti quos est vel"
-      },
-      {
-        "subtitle": "Use Case",
-        "body": "lorem ipsum dolor sit amet consectetur adipiscing elit et et dignissimos ullamco reprehenderit est distinctio soluta maxime officia vero harum dolor nulla molestias atque rerum officia laborum qui atque tempor reprehenderit nulla animi quo ducimus fuga adipiscing laborum ut labore facilis pariatur blanditiis atque incididunt mollit deleniti quos est vel"
-      },
-      {
-        "subtitle": "How To",
-        "body": "lorem ipsum dolor sit amet consectetur adipiscing elit et et dignissimos ullamco reprehenderit est distinctio soluta maxime officia vero harum dolor nulla molestias atque rerum officia laborum qui atque tempor reprehenderit nulla animi quo ducimus fuga adipiscing laborum ut labore facilis pariatur blanditiis atque incididunt mollit deleniti quos est vel"
+        "subtitle": "",
+        "body": ""
       }
     ]
   },
   {
-    "id": 2,
-    "name": "Portfolio",
-    "desc": "This is a test project to showcase the project card",
-    "tech": ["React", "CSS", "TypeScript"],
-    "btext": "In Progress",
-    "btype": "warn",
-    "progress": 75,
-    "images": ["thumbnail.jpg"],
-    "link": "https://tarcies.dev"
-  },
-  {
-    "id": 3,
-    "name": "Test Project",
-    "desc": "This is a test project to showcase the project card",
-    "tech": ["TypeScript", "PostgreSQL"],
-    "btext": "Archive",
-    "btype": "muted",
-    "progress": 30,
-    "images": ["thumbnail.jpg"],
-    "link": "",
+    "id": 12,
+    "name": "ReefWatch",
+    "desc": "",
+    "tech": ["Python", "MongoDB", "SQL"],
+    "btext": "Done",
+    "btype": "success",
+    "progress": 100,
+    "images": [
+      "thumbnail.jpg",
+      "1.jpg",
+      "2.jpg",
+      "3.jpg",
+      "4.jpg",
+      "5.jpg",
+      "6.jpg",
+      "7.jpg",
+      "8.jpg"
+    ],
+    "link": "https://github.com/tarcies/reefwatch",
     "text": [
       {
-        "subtitle": "About",
-        "body": "lorem ipsum dolor sit amet consectetur adipiscing elit et et dignissimos ullamco reprehenderit est distinctio soluta maxime officia vero harum dolor nulla molestias atque rerum officia laborum qui atque tempor reprehenderit nulla animi quo ducimus fuga adipiscing laborum ut labore facilis pariatur blanditiis atque incididunt mollit deleniti quos est vel"
+        "subtitle": "",
+        "body": ""
       }
     ]
   },
   {
-    "id": 4,
-    "name": "Test Project",
-    "desc": "This is a test project to showcase the project card",
-    "tech": ["Next.js", "TypeScript"],
+    "id": 11,
+    "name": "TrailHire",
+    "desc": "",
+    "tech": ["Python", "Flask", "Redis"],
+    "btext": "Done",
+    "btype": "success",
+    "progress": 100,
+    "images": ["thumbnail.jpg", "1.jpg", "2.jpg", "3.jpg"],
+    "link": "https://github.com/tarcies/trailhire",
+    "text": [
+      {
+        "subtitle": "",
+        "body": ""
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Nod-Krai Edit",
+    "desc": "",
+    "tech": ["DaVinci Resolve"],
     "btext": "Done",
     "btype": "success",
     "progress": 100,
     "images": ["thumbnail.jpg"],
-    "link": "",
+    "link": "https://youtu.be/trSlaJU6suw",
     "text": [
       {
-        "subtitle": "About",
-        "body": "lorem ipsum dolor sit amet consectetur adipiscing elit et et dignissimos ullamco reprehenderit est distinctio soluta maxime officia vero harum dolor nulla molestias atque rerum officia laborum qui atque tempor reprehenderit nulla animi quo ducimus fuga adipiscing laborum ut labore facilis pariatur blanditiis atque incididunt mollit deleniti quos est vel"
+        "subtitle": "",
+        "body": ""
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Pomogotchi",
+    "desc": "",
+    "tech": ["ESP32", "C/C++", "Soldering"],
+    "btext": "Done",
+    "btype": "success",
+    "progress": 100,
+    "images": ["thumbnail.jpg"],
+    "link": "https://youtu.be/RktscHebXC0",
+    "text": [
+      {
+        "subtitle": "",
+        "body": ""
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Earth's Voice",
+    "desc": "",
+    "tech": ["HTML", "CSS", "JavaScript"],
+    "btext": "Done",
+    "btype": "success",
+    "progress": 100,
+    "images": ["thumbnail.jpg"],
+    "link": "https://github.com/tarcies/earths-voice",
+    "text": [
+      {
+        "subtitle": "",
+        "body": ""
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "IoT Home Security",
+    "desc": "",
+    "tech": ["RaspberryPi", "Python"],
+    "btext": "Done",
+    "btype": "success",
+    "progress": 100,
+    "images": ["thumbnail.jpg"],
+    "link": "https://youtu.be/5JzplIAH10c",
+    "text": [
+      {
+        "subtitle": "",
+        "body": ""
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Mini Dungeon Game",
+    "desc": "",
+    "tech": ["Java"],
+    "btext": "Done",
+    "btype": "success",
+    "progress": 100,
+    "images": ["thumbnail.jpg", "1.jpg"],
+    "link": "https://github.com/UniSunshineCoast/ict221-mini-dungeon-usc-TP111/",
+    "text": [
+      {
+        "subtitle": "",
+        "body": ""
       }
     ]
   },
   {
     "id": 5,
-    "name": "Test Project",
-    "desc": "This is a test project to showcase the project card",
-    "tech": ["TypeScript"],
-    "btext": "Docs",
-    "btype": "info",
-    "progress": 76,
+    "name": "RC Glove Car",
+    "desc": "",
+    "tech": ["MicroBit", "C/C++", "3D Printing"],
+    "btext": "Done",
+    "btype": "success",
+    "progress": 100,
     "images": ["thumbnail.jpg"],
+    "link": "https://youtu.be/nHbnyTUSN3o",
+    "text": [
+      {
+        "subtitle": "",
+        "body": ""
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Finding Atlantis Game Trailer",
+    "desc": "",
+    "tech": ["Blender", "Unity", "DaVinci Resolve"],
+    "btext": "Done",
+    "btype": "success",
+    "progress": 100,
+    "images": ["thumbnail.jpg"],
+    "link": "https://youtu.be/xafbUZs_4oE",
+    "text": [
+      {
+        "subtitle": "",
+        "body": ""
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Bubble Tea Animation",
+    "desc": "",
+    "tech": ["Blender", "DaVinci Resolve"],
+    "btext": "Done",
+    "btype": "success",
+    "progress": 100,
+    "images": ["thumbnail.jpg"],
+    "link": "https://youtu.be/j5N_AfAOYZs",
+    "text": [
+      {
+        "subtitle": "",
+        "body": ""
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Dungeon Hunter",
+    "desc": "",
+    "tech": ["C#", "Unity", "Blender"],
+    "btext": "Done",
+    "btype": "success",
+    "progress": 100,
+    "images": [
+      "thumbnail.jpg",
+      "1.jpg",
+      "2.jpg",
+      "3.jpg",
+      "4.jpg",
+      "5.jpg",
+      "6.jpg",
+      "7.jpg",
+      "8.jpg",
+      "9.jpg",
+      "10.jpg",
+      "11.jpg",
+      "12.jpg",
+      "13.jpg",
+      "14.jpg",
+      "15.jpg",
+      "16.jpg",
+      "17.jpg"
+    ],
+    "link": "https://tarcies.itch.io/dungeon-hunters",
+    "text": [
+      {
+        "subtitle": "",
+        "body": ""
+      }
+    ]
+  },
+  {
+    "id": 1,
+    "name": "Monopoly",
+    "desc": "",
+    "tech": ["C#", "Unity", "Blender"],
+    "btext": "Done",
+    "btype": "success",
+    "progress": 100,
+    "images": ["thumbnail.jpg", "1.jpg", "2.jpg"],
     "link": "",
     "text": [
       {
-        "subtitle": "About",
-        "body": "lorem ipsum dolor sit amet consectetur adipiscing elit et et dignissimos ullamco reprehenderit est distinctio soluta maxime officia vero harum dolor nulla molestias atque rerum officia laborum qui atque tempor reprehenderit nulla animi quo ducimus fuga adipiscing laborum ut labore facilis pariatur blanditiis atque incididunt mollit deleniti quos est vel"
+        "subtitle": "",
+        "body": ""
       }
     ]
   }
