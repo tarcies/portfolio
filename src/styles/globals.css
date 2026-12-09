@@ -7,7 +7,7 @@
   font-size: 48px;
   letter-spacing: -0.03em;
   @media (max-width: 1024px) {
-    font-size: 28px;
+    font-size: max(5dvw, 28px);
   }
 }
 
@@ -17,7 +17,7 @@
   font-weight: 700;
   font-size: 36px;
   @media (max-width: 1024px) {
-    font-size: 24px;
+    font-size: max(4dvw, 24px);
   }
 }
 
@@ -27,7 +27,7 @@
   font-weight: 600;
   font-size: 24px;
   @media (max-width: 1024px) {
-    font-size: 20px;
+    font-size: max(3dvw, 20px);
   }
 }
 
@@ -37,7 +37,7 @@
   font-weight: 400;
   font-size: 14px;
   @media (max-width: 1024px) {
-    font-size: 12px;
+    font-size: max(2dvw, 12px);
   }
 }
 
@@ -50,7 +50,7 @@
   letter-spacing: 0.1em;
   color: var(--text-muted);
   @media (max-width: 1024px) {
-    font-size: 9px;
+    font-size: max(1dvw, 9px);
   }
 }
 
