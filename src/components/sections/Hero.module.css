@@ -21,14 +21,14 @@
 
   width: 80dvw;
   max-width: 600px;
-  height: 80dvh;
+  height: 80dvw;
   max-height: 600px;
 
   align-self: center;
   justify-self: center;
 
-  padding: 20dvh 0;
-  margin: 5dvh 0;
+  padding: min(20dvh, 15%) 0;
+  margin: 5dvw 0;
 
   overflow-y: auto;
   scrollbar-width: none;
@@ -48,9 +48,17 @@
   }
 }
 
+.circle > :first-child {
+  margin-top: 50%;
+}
+
+.circle > :last-child {
+  margin-bottom: 50%;
+}
+
 .circle a {
-  flex: 0 0 min(18dvh, 600px);
-  height: min(18dvh, 600px);
+  flex: 0 0 80%;
+  height: 80%;
   display: grid;
   place-items: center;
   scroll-snap-align: center;
